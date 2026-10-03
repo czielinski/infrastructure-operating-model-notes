@@ -1,19 +1,17 @@
 # Infrastructure operating model notes
 
-Working notes on operating models for infrastructure and platform organizations: ownership, build to run, and sourcing.
+Material for clarifying how a service will be owned, supported and changed after delivery.
 
-## Why this exists
+## Start here
+- [Service readiness review](templates/service-readiness.md)
 
-Most platform trouble is organizational, not technical: unclear ownership, parallel structures, technology that enters production without anyone signed up to run it. These notes collect the structures that prevent that.
+## Notes
+- [Build to run](build-to-run.md)
+- [Platform ownership](platform-ownership.md)
+- [Sourcing responsibilities](sourcing-guardrails.md)
 
-## Contents
+The readiness review is a conversation aid. Use it early in design and revisit it before service acceptance. The evidence required should reflect service criticality and the organisation’s own policies.
 
-Start with `platform-ownership.md`, then `build-to-run.md` and `sourcing-guardrails.md`.
+Separate the responsibilities for a shared platform from those for the workloads running on it. A platform team cannot silently inherit responsibility for every application.
 
-## Status and scope
-
-Personal working notes, evolving. Generic frameworks only, no employer material. Views are my own.
-
-## License
-
-Text: CC BY 4.0. Code samples: MIT.
+Personal notes and reusable templates; not an employer’s service-acceptance policy. Text and templates are licensed under [CC BY 4.0](LICENSE).

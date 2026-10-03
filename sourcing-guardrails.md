@@ -1,21 +1,28 @@
-# Sourcing guardrails
+# Sourcing responsibilities
 
-Sourcing decisions made case by case drift toward whatever is easiest that quarter. A small set of guardrails keeps them consistent.
+The choice between internal delivery, managed services and specialist support should account for the capability needed over the service's life. Purchase price and immediate staff availability cover only part of that decision.
 
 ## Decision criteria
 
-Five questions, asked in order, settle most cases:
+Consider these questions together; their weight depends on the service:
 
-1. **Criticality.** How bad is a day without this service? Continuity-critical capabilities need internal anchoring.
-2. **Differentiation.** Does doing this ourselves create any advantage, or is it a commodity?
-3. **Data sensitivity.** What data does the work touch, and what does that imply for who may touch it?
-4. **Market availability.** Can the skill be bought reliably, or is it scarce enough that losing it hurts?
-5. **Knowledge retention.** If external people leave tomorrow, what stays behind?
+1. **Service impact:** what happens if it is unavailable, and what response and recovery capability is needed?
+2. **Internal capability:** which knowledge must remain available to set requirements, assess delivery and coordinate incidents?
+3. **Data and access:** which handling, location and access requirements apply to each party?
+4. **Supplier capability:** can the provider demonstrate the required support, expertise and capacity?
+5. **Lifecycle cost:** what do transition, operation, internal coordination, change and exit cost?
+6. **Dependencies:** how concentrated is the reliance on one supplier, contract or individual?
 
-## The rule of thumb
+## Retain the ability to steer the service
 
-Critical services stay internal; external support is targeted relief for peaks and specialties, not a permanent load-bearing wall. Externals extending an internal team's capacity is healthy. Externals being the only people who understand a critical service is a risk wearing a cost-savings label.
+A critical service can have a substantial external operating component. The organisation still needs the authority and knowledge to understand its dependencies, challenge service performance, agree changes and manage disruption.
 
-## Contract hygiene
+External specialists may provide lasting capability as well as temporary capacity. Make that dependency visible and assess whether the contract, retained knowledge and alternative arrangements support the required continuity.
 
-Whatever the sourcing mix, three clauses protect the operating model: documentation is a deliverable, not a favor; knowledge transfer is an acceptance criterion for every engagement; and every contract has a defined exit, including who takes over what. Dependence that cannot be unwound was never a sourcing decision. It was a surrender.
+## Make the boundaries operational
+
+Agree service scope, support hours, escalation contacts and responsibility for incidents that cross supplier boundaries. Define the documentation, access and knowledge transfer needed for the agreed operating tasks. Specify how data, configuration and responsibilities can move at the end of the arrangement.
+
+For example, two suppliers may each meet their own support commitment while an integration failure has no coordinator. Assign that coordinating responsibility before accepting the service.
+
+Use the [service readiness review](templates/service-readiness.md) to connect supplier commitments to the responsibilities of the internal team.
