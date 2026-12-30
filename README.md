@@ -1,20 +1,21 @@
-# Infrastructure operating models: who runs the shared service?
+# Running shared infrastructure
 
-Moving several teams onto one platform can leave them with several ways to request access, escalate an incident or introduce a change. I use two checks: can people find the standard route, and does someone have the authority and capacity to act when it fails?
+A database administrator finishes a restore. The application still can’t read the data. Who can say that the service is back?
 
-## Working templates
+I use examples like this to work out where the job of the infrastructure team ends and where an application team or supplier needs to take over. The distinction matters just as much for a service in a sovereign cloud as it does for a database on a server in the data centre.
 
-- **[Ownership map](templates/ownership-map.md)**. Use the example of a shared collaboration service to separate who decides, who does the work and who provides cover. A blank worksheet follows the example.
-- **[Service readiness review](templates/service-readiness.md)**. Walk through support, monitoring, recovery, security, cost and exit with the team that will take the service into operation.
+## Two worksheets
 
-## Three recurring decisions
+The [ownership map](templates/ownership-map.md) starts with a database restore. A second example covers access to a shared workspace. There’s a blank copy for your own service.
 
-| Situation | What to settle |
-| --- | --- |
-| [Introducing a platform](platform-ownership.md) | Which decisions belong to the platform team and which stay with the teams using it? |
-| [Moving from project to operations](build-to-run.md) | Who accepts the service and has time to test, change and support it after the project ends? |
-| [Using an external provider](sourcing-guardrails.md) | What can the provider do independently, and which responsibilities must stay in the organisation? |
+The [service readiness review](templates/service-readiness.md) is for the team that will take over a new service. Try it during the pilot, when there’s still time to change the design.
 
-For a related architecture decision, see [when to consolidate monitoring platforms](https://github.com/czielinski/architecture-governance-notes/blob/main/platform-consolidation.md). Two tools may still need only one incident process.
+## Notes
 
-[Christian Zielinski](https://czielinski.de/) · Personal notes and templates, not an employer's policy · [CC BY 4.0](LICENSE)
+- [Platform ownership](platform-ownership.md): which decisions stay with the teams using the service.
+- [Build to run](build-to-run.md): how to agree on a handover with the receiving team.
+- [Working with an external provider](sourcing-guardrails.md): what a supplier can decide independently.
+
+There’s a related [monitoring example](https://github.com/czielinski/architecture-governance-notes/blob/main/platform-consolidation.md) in my architecture notes. Two tools remain in use, but both follow the same incident process.
+
+[Christian Zielinski](https://czielinski.de/) · Personal notes and examples · [CC BY 4.0](LICENSE)
