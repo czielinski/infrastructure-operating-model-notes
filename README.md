@@ -1,17 +1,20 @@
-# Infrastructure operating model notes
+# Infrastructure operating models: who runs the shared service?
 
-Material for clarifying how a service will be owned, supported and changed after delivery.
+Moving several teams onto one platform can leave them with several ways to request access, escalate an incident or introduce a change. I use two checks: can people find the standard route, and does someone have the authority and capacity to act when it fails?
 
-## Start here
-- [Service readiness review](templates/service-readiness.md)
+## Working templates
 
-## Notes
-- [Build to run](build-to-run.md)
-- [Platform ownership](platform-ownership.md)
-- [Sourcing responsibilities](sourcing-guardrails.md)
+- **[Ownership map](templates/ownership-map.md)**. Use the example of a shared collaboration service to separate who decides, who does the work and who provides cover. A blank worksheet follows the example.
+- **[Service readiness review](templates/service-readiness.md)**. Walk through support, monitoring, recovery, security, cost and exit with the team that will take the service into operation.
 
-The readiness review is a conversation aid. Use it early in design and revisit it before service acceptance. The evidence required should reflect service criticality and the organisation’s own policies.
+## Three recurring decisions
 
-Separate the responsibilities for a shared platform from those for the workloads running on it. A platform team cannot silently inherit responsibility for every application.
+| Situation | What to settle |
+| --- | --- |
+| [Introducing a platform](platform-ownership.md) | Which decisions belong to the platform team and which stay with the teams using it? |
+| [Moving from project to operations](build-to-run.md) | Who accepts the service and has time to test, change and support it after the project ends? |
+| [Using an external provider](sourcing-guardrails.md) | What can the provider do independently, and which responsibilities must stay in the organisation? |
 
-Personal notes and reusable templates; not an employer’s service-acceptance policy. Text and templates are licensed under [CC BY 4.0](LICENSE).
+For a related architecture decision, see [when to consolidate monitoring platforms](https://github.com/czielinski/architecture-governance-notes/blob/main/platform-consolidation.md). Two tools may still need only one incident process.
+
+[Christian Zielinski](https://czielinski.de/) · Personal notes and templates, not an employer's policy · [CC BY 4.0](LICENSE)
